@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saumika on the Moon</title>
+<style>
+body {
+  margin: 0;
+  background: #090d18;
+  color: white;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+header { padding: 35px 15px 15px; }
+h1 { color: #f5d88b; letter-spacing: 3px; }
+p { color: #cbd2e2; }
+.map {
+  position: relative;
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 12px;
+}
+.map img {
+  width: 100%;
+  border-radius: 14px;
+  display: block;
+}
+.marker {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.pin {
+  width: 18px;
+  height: 18px;
+  background: #ffd76a;
+  border: 3px solid white;
+  border-radius: 50%;
+  margin: auto;
+  box-shadow: 0 0 20px #ffd76a;
+}
+.name {
+  margin-top: 9px;
+  background: #f5d88b;
+  color: #171321;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.details { padding: 20px; }
+a { color: #f5d88b; }
+</style>
+</head>
+<body>
+<header>
+  <h1>SAUMIKA 🌙</h1>
+  <p>A little place in the vastness of the Moon, dedicated to you.</p>
+</header>
+
+<div class="map">
+  <img src="lunar-surface.webp" alt="Lunar surface near Saumika's selected location">
+  <div class="marker">
+    <div class="pin"></div>
+    <div class="name">SAUMIKA</div>
+  </div>
+</div>
+
+<div class="details">
+  <h2>Your little point on the Moon</h2>
+  <p>Latitude: 24.75588° N</p>
+  <p>Longitude: 21.05374° E</p>
+  <p>Near Sarabhai Crater</p>
+  <p><a href="https://quickmap.lroc.asu.edu/" target="_blank" rel="noopener">Explore the real lunar map</a></p>
+  <p><a href="index.html">← Back to the dedication page</a></p>
+  <p><small>This is a personal dedication marker, not an official lunar place name.</small></p>
+</div>
+</body>
+</html>
